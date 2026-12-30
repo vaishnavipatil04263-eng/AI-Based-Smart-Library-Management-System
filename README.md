@@ -26,6 +26,8 @@ GRANT ALL PRIVILEGES ON smart_library.* TO 'smart_library'@'localhost';
 
 Set `DB_USER` and `DB_PASSWORD` in `.env` to match that account. Then initialize and run:
 
+
+Developer Name: Vaishnavi Anna Patil
 ```powershell
 python manage.py migrate
 python manage.py seed_demo
